@@ -4,10 +4,10 @@ A backend-first **benchmarking and regression-testing harness for RAG pipelines*
 
 ## Planned Increments (Issues / PRs)
 - [x] **Increment 1:** Project structure, deterministic text chunker, unit tests, and GitHub Actions CI
-- [ ] **Increment 2:** FastAPI service skeleton (`/health`, `/documents/chunk`) + Pydantic schemas + API tests
-- [ ] **Increment 3:** In-memory / BM25 keyword retriever + evaluation dataset loader
-- [ ] **Increment 4:** Vector embeddings + PostgreSQL/`pgvector` hybrid RRF retrieval
-- [ ] **Increment 5:** Automated retrieval evaluation metrics (`Recall@K`, `MRR`, latency tracking)
+- [x] **Increment 2:** In-memory Okapi BM25 retriever + evaluation metrics (`Recall@K`, `MRR`, p95 latency)
+- [ ] **Increment 3:** FastAPI service skeleton (`/health`, `/documents/chunk`, `/eval`) + Pydantic schemas + API tests
+- [ ] **Increment 4:** Evaluation dataset loader + CLI benchmark runner for comparing retrieval configs
+- [ ] **Increment 5:** Vector embeddings + PostgreSQL/`pgvector` hybrid RRF retrieval
 - [ ] **Increment 6:** `Dockerfile` + `docker-compose.yml` + React/Next.js inspection UI
 
 ## Quick Start
